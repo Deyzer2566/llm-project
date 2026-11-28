@@ -91,14 +91,6 @@ def run_agent(
                     messages.append(response.as_message())
                     messages.append(tool_message(call, {"error": step.error}))
                     continue
-            
-            if tool_name == "create_service_order":
-                if "qty" in args and qty_in_question is None:
-                    step.error = "Количество не указано в вопросе. Уточните у пользователя, сколько штук заказать."
-                    steps.append(step)
-                    messages.append(response.as_message())
-                    messages.append(tool_message(call, {"error": step.error}))
-                    continue
 
             if tool_name == "create_service_order" and not confirm:
                 steps.append(step)
