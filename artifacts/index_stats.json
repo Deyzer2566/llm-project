@@ -9,6 +9,6 @@
     "calls": 105,
     "cache_hits": 96,
     "prompt_tokens": 216884,
-    "completion_tokens": 41915
+    "completion_tokens": 41789
   }
 }

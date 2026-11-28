@@ -3,7 +3,7 @@
     "mode": "global",
     "model": "qwen3:4b-instruct-2507-q4_K_M",
     "questions": 24,
-    "accuracy": 0.292,
+    "accuracy": 0.25,
     "by_type": {
       "local": {
         "questions": 5,
@@ -15,7 +15,7 @@
       },
       "global": {
         "questions": 4,
-        "accuracy": 0.25
+        "accuracy": 0.0
       },
       "tool": {
         "questions": 5,
@@ -29,8 +29,8 @@
     "fabricated_rate": 0.0,
     "source_recall": 0.0,
     "rejected_calls_rate": 0.0,
-    "llm_calls_per_question": 13.292,
-    "tokens_per_question": 6695.25
+    "llm_calls_per_question": 13.333,
+    "tokens_per_question": 6584.083
   },
   "rows": [
     {
@@ -46,13 +46,13 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6558
+      "tokens": 6431
     },
     {
       "id": "dev-02",
       "type": "local",
       "question": "На отказ какого узла указывает ошибка E-22?",
-      "answer": "На отказ циркуляционного насоса указывает ошибка E-22.",
+      "answer": "На отказ узла «циркуляционный насос»",
       "correct": true,
       "refused": false,
       "fabricated": [],
@@ -61,28 +61,28 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6816
+      "tokens": 6688
     },
     {
       "id": "dev-03",
       "type": "local",
       "question": "Кто поставляет деталь P-3062C?",
-      "answer": "в базе знаний не найдено",
+      "answer": "Нет информации.",
       "correct": false,
-      "refused": true,
+      "refused": false,
       "fabricated": [],
       "sources": [],
       "source_recall": 0.0,
       "steps": [],
       "rejected_steps": 0,
-      "llm_calls": 13,
-      "tokens": 6506
+      "llm_calls": 14,
+      "tokens": 6646
     },
     {
       "id": "dev-04",
       "type": "local",
       "question": "В какую линейку входит модель BZ-210?",
-      "answer": "Модель BZ-210 входит в линейку «Бриз».",
+      "answer": "Модель BZ-210 входит в линейку Бриз.",
       "correct": true,
       "refused": false,
       "fabricated": [],
@@ -91,7 +91,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6849
+      "tokens": 6718
     },
     {
       "id": "dev-05",
@@ -106,7 +106,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6806
+      "tokens": 6679
     },
     {
       "id": "dev-06",
@@ -121,7 +121,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6845
+      "tokens": 6718
     },
     {
       "id": "dev-07",
@@ -136,7 +136,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6851
+      "tokens": 6724
     },
     {
       "id": "dev-08",
@@ -151,7 +151,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6636
+      "tokens": 6509
     },
     {
       "id": "dev-09",
@@ -166,7 +166,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6688
+      "tokens": 6561
     },
     {
       "id": "dev-10",
@@ -181,7 +181,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6662
+      "tokens": 6535
     },
     {
       "id": "dev-11",
@@ -196,7 +196,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6623
+      "tokens": 6496
     },
     {
       "id": "dev-12",
@@ -211,13 +211,13 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6636
+      "tokens": 6509
     },
     {
       "id": "dev-13",
       "type": "global",
       "question": "Какой узел чаще всего отказывает в линейке «Арктика»?",
-      "answer": "Вентилятор конденсатора чаще всего отказывает в линейке «Арктика».",
+      "answer": "Реле давления и реле протока чаще всего отказывают.",
       "correct": false,
       "refused": false,
       "fabricated": [],
@@ -226,14 +226,14 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6916
+      "tokens": 6848
     },
     {
       "id": "dev-14",
       "type": "global",
       "question": "Какой узел чаще всего отказывает в линейке «Гольфстрим»?",
-      "answer": "В линейке «Гольфстрим» чаще всего отказывает циркуляционный насос.",
-      "correct": true,
+      "answer": "Реле давления и реле протока чаще всего отказывают.",
+      "correct": false,
       "refused": false,
       "fabricated": [],
       "sources": [],
@@ -241,7 +241,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 14,
-      "tokens": 6934
+      "tokens": 6866
     },
     {
       "id": "dev-15",
@@ -256,7 +256,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6532
+      "tokens": 6405
     },
     {
       "id": "dev-16",
@@ -271,7 +271,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6597
+      "tokens": 6470
     },
     {
       "id": "dev-17",
@@ -286,7 +286,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6792
+      "tokens": 6665
     },
     {
       "id": "dev-18",
@@ -301,7 +301,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6831
+      "tokens": 6704
     },
     {
       "id": "dev-19",
@@ -316,7 +316,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6636
+      "tokens": 6509
     },
     {
       "id": "dev-20",
@@ -331,7 +331,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6636
+      "tokens": 6509
     },
     {
       "id": "dev-21",
@@ -346,7 +346,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6753
+      "tokens": 6626
     },
     {
       "id": "dev-22",
@@ -361,7 +361,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6532
+      "tokens": 6405
     },
     {
       "id": "dev-23",
@@ -376,7 +376,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6571
+      "tokens": 6444
     },
     {
       "id": "dev-24",
@@ -391,7 +391,7 @@
       "steps": [],
       "rejected_steps": 0,
       "llm_calls": 13,
-      "tokens": 6480
+      "tokens": 6353
     }
   ]
 }
