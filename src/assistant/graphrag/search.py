@@ -96,7 +96,7 @@ def local_search(question: str, kb: KnowledgeBase, llm: LLMClient) -> Answer:
     else:
         anchor = list(anchor_nodes)[0]
         edges_in_neighborhood = set()
-        for edge in nx.bfs_edges(undirected, anchor):
+        for edge in nx.bfs_edges(undirected, anchor, depth_limit=2):
             edges_in_neighborhood.add(edge)
             edges_in_neighborhood.add((edge[1], edge[0]))
             
